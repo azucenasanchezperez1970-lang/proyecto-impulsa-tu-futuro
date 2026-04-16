@@ -61,7 +61,7 @@ export function Header() {
       </motion.div>
 
       {/* Navigation */}
-      <nav className="absolute top-6 right-6 flex items-center gap-4 md:gap-6">
+      <nav className="absolute top-6 right-6 flex gap-4 md:gap-6">
         <a
           href="#sobre-mi"
           className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
